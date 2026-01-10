@@ -1,0 +1,80 @@
+{
+  "Qualcomm.APQ8064E.Device.Specification.LM80-P0598-1.RevD.pdf": {
+    "title": "Device.Specification",
+    "number": "LM80-P0598-1",
+    "revision": "RevD",
+    "original_filename": "snapdragon-600-datasheet.pdf"
+  },
+  "Qualcomm.APQ8064E.Hardware.Register.Description.LM80-P0598-5.RevC.pdf": {
+    "title": "Hardware.Register.Description",
+    "number": "LM80-P0598-5",
+    "revision": "RevC",
+    "original_filename": "hardware-registers-description.pdf"
+  },
+  "Qualcomm.APQ8064E.PMIC.APSS.Interface.Specification.LM80-P0598-11.RevA.pdf": {
+    "title": "PMIC.APSS.Interface.Specification",
+    "number": "LM80-P0598-11",
+    "revision": "RevA",
+    "original_filename": "pmic-apss-interface-specification.pdf"
+  },
+  "Qualcomm.APQ8064E.PMM8920.Device.Specification.LM80-P0598-4.RevB.pdf": {
+    "title": "PMM8920.Device.Specification",
+    "number": "LM80-P0598-4",
+    "revision": "RevB",
+    "original_filename": "pmm8920-device-specification.pdf"
+  },
+  "Qualcomm.APQ8064E.GPIO.Pin.Assignment.LM80-P0598-13.RevA.pdf": {
+    "title": "GPIO.Pin.Assignment",
+    "number": "LM80-P0598-13",
+    "revision": "RevA",
+    "original_filename": "gpio-pin-assignment.pdf"
+  },
+  "Qualcomm.APQ8064E.WCD9311.Audio.Codec.Device.Specification.LM80-P0598-3.RevB.pdf": {
+    "title": "WCD9311.Audio.Codec.Device.Specification",
+    "number": "LM80-P0598-3",
+    "revision": "RevB",
+    "original_filename": "wcd9311-audio-codec-specification.pdf"
+  },
+  "Qualcomm.APQ8064E.GPS.Quality.Crystal.LM80-P0436-39.RevB.pdf": {
+    "title": "GPS.Quality.Crystal",
+    "number": "LM80-P0436-39",
+    "revision": "RevB",
+    "original_filename": "gps-quality-crystal.pdf"
+  },
+  "Qualcomm.APQ8064E.AR3002.Bluetooth.Datasheet.LM80-P0598-9.RevA.pdf": {
+    "title": "AR3002.Bluetooth.Datasheet",
+    "number": "LM80-P0598-9",
+    "revision": "RevA",
+    "original_filename": "bluetooth-datasheet.pdf"
+  },
+  "Qualcomm.APQ8064E.QCA6234.Datasheet.LM80-P0598-12.RevA.pdf": {
+    "title": "QCA6234.Datasheet",
+    "number": "LM80-P0598-12",
+    "revision": "RevA",
+    "original_filename": "qca6234-datasheet.pdf"
+  },
+  "Qualcomm.APQ8064E.DSI.Programming.Guide.LM80-P0436-4.RevA.zip": {
+    "title": "DSI.Programming.Guide",
+    "number": "LM80-P0436-4",
+    "revision": "RevA",
+    "original_filename": "dsi-programming-guide.zip"
+  },
+  "Qualcomm.APQ8064E.Memory.Controller.Settings.LM80-P0598-6.RevB.pdf": {
+    "title": "Memory.Controller.Settings",
+    "number": "LM80-P0598-6",
+    "revision": "RevB",
+    "original_filename": "memory-controller-settings.pdf"
+  },
+  "Qualcomm.APQ8064E.MMC.SD.Card.AppNote.LM80-P0598-7.RevB.pdf": {
+    "title": "MMC.SD.Card.AppNote",
+    "number": "LM80-P0598-7",
+    "revision": "RevB",
+    "original_filename": "mmc-sd-card.pdf"
+  },
+  "Qualcomm.APQ8064E.AR6004.WLAN.Datasheet.LM80-P0598-10.RevA.pdf": {
+    "title": "AR6004.WLAN.Datasheet",
+    "number": "LM80-P0598-10",
+    "revision": "RevA",
+    "original_filename": "wifi-datasheet.pdf"
+  }
+}

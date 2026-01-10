@@ -1,0 +1,14 @@
+{
+  "snapdragon-600-datasheet.pdf": "https://developer.qualcomm.com/qfile/28866/lm80-p0598-1_d_apq8064e_dev_spec.pdf",
+  "hardware-registers-description.pdf": "https://developer.qualcomm.com/qfile/29143/lm80-p0598-5_c_apq8064_hrd.pdf",
+  "pmic-apss-interface-specification.pdf": "https://developer.qualcomm.com/qfile/28872/lm80-p0598-11_pmic_apss_isod.pdf",
+  "pmm8920-device-specification.pdf": "https://developer.qualcomm.com/qfile/28867/lm80-p0598-4_b_pmm8920_pwr_mgt_mod_device_spec.pdf",
+  "gpio-pin-assignment.pdf": "https://developer.qualcomm.com/qfile/29567/lm80-p0598-13_apq8064_gpio_pinassignment.pdf",
+  "wcd9311-audio-codec-specification.pdf": "https://developer.qualcomm.com/qfile/28868/lm80-p0598-3_b_wcd9311_audio_codec_device_spec.pdf",
+  "gps-quality-crystal.pdf": "https://developer.qualcomm.com/qfile/29389/lm80-p0436-39_b_gps_quality_19-2_mhz_crystal_th_xtal.pdf",
+  "bluetooth-datasheet.pdf": "https://developer.qualcomm.com/qfile/28870/lm80-p0598-9_ar3002_single_chip_bluetoothv4.0uart_hci_datasheet.pdf",
+  "qca6234-datasheet.pdf": "https://developer.qualcomm.com/qfile/28871/lm80-p0598-12_qca6234_datasheet.pdf",
+  "dsi-programming-guide.zip": "https://developer.qualcomm.com/qfile/28816/dsi-porting-guide.zip",
+  "memory-controller-settings.pdf": "https://developer.qualcomm.com/qfile/28875/lm80-p0598-6_b_apq8064_recmemcontrollerdevicesettingsappnote.pdf",
+  "mmc-sd-card.pdf": "https://developer.qualcomm.com/qfile/28876/lm80-p0598-7_b_mmcard_sd_appnote.pdf"
+}
