@@ -1,0 +1,9 @@
+{
+  "name": "qualcomm-apq8064e-docs",
+  "version": "0.1.0",
+  "description": "Scripts for fetching Qualcomm APQ8064E (Snapdragon 600E) Documentation from Web Archive",
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {}
+}
